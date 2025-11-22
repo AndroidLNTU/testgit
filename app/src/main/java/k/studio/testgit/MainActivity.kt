@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
             TestGitTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Test project",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
